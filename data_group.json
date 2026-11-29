@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-28T06:08:14Z",
-  "generatedAt": "2026-11-28T06:08:14Z",
+  "updated": "2026-11-29T05:25:27Z",
+  "generatedAt": "2026-11-29T05:25:27Z",
   "items": [
+    {
+      "assetId": 117578296696133,
+      "name": "Cute Cat Addon Key Of Infinite Wonders",
+      "type": "BackAccessory",
+      "price": 140,
+      "created": "2026-11-28T16:41:39.972Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-2d2e11c539de10156e163ab72f40f17c/420/420/BackAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 109464026368546,
+      "name": "Christmas Star Addon Key Of Infinite Wonders",
+      "type": "BackAccessory",
+      "price": 140,
+      "created": "2026-11-28T13:18:47.561Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-0fc3a39b00a13e2e706857623273a1fc/420/420/BackAccessory/Png/noFilter",
+      "favorites": 1
+    },
     {
       "assetId": 94807180170665,
       "name": "Green Christmas Ball Addon Key of Infinite Wonders",
@@ -72,7 +90,7 @@
       "price": 140,
       "created": "2026-11-27T15:01:31.52Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-3328150848c9b8629d6784847c035e76/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": null
     },
     {
       "assetId": 88255039615330,
@@ -738,7 +756,7 @@
       "price": 95,
       "created": "2026-09-17T18:35:20.761Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-4646da3e692c83a7619b0759637f8982/420/420/Hat/Png/noFilter",
-      "favorites": 113
+      "favorites": 114
     },
     {
       "assetId": 112945433462745,
@@ -747,7 +765,7 @@
       "price": 140,
       "created": "2026-09-14T11:12:45.989Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-e31330f2281bcca6991b41de452dd653/420/420/BackAccessory/Png/noFilter",
-      "favorites": 638
+      "favorites": 639
     },
     {
       "assetId": 80860606569189,
@@ -954,7 +972,7 @@
       "price": 95,
       "created": "2026-08-12T11:27:40.719Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-25909e06a590ac847a1a1cc06c50881d/420/420/Hat/Png/noFilter",
-      "favorites": 20
+      "favorites": 22
     },
     {
       "assetId": 86833032942528,
@@ -1144,15 +1162,6 @@
       "created": "2026-07-01T20:56:40.248Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-69fb50178852b0cf28fe6a7d2ffd1727/420/420/Hat/Png/noFilter",
       "favorites": 5
-    },
-    {
-      "assetId": 77973736333610,
-      "name": "Green arcane fedora",
-      "type": "Hat",
-      "price": 95,
-      "created": "2026-06-30T20:07:14.793Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-9e851cd123850b10bfd2ece4add14bd6/420/420/Hat/Png/noFilter",
-      "favorites": 80
     },
     {
       "assetId": 97661607279475,
@@ -1368,7 +1377,7 @@
       "price": 55,
       "created": "2026-04-10T22:51:14.139Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-4a58b39d7d4c051d674df8a53f5a8c49/420/420/NeckAccessory/Png/noFilter",
-      "favorites": 17
+      "favorites": 18
     },
     {
       "assetId": 134442603728020,
@@ -1764,7 +1773,7 @@
       "price": 95,
       "created": "2026-01-19T20:55:59.983Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-509f068e74b35b64c4641715c9b0e125/420/420/Hat/Png/noFilter",
-      "favorites": 339
+      "favorites": null
     },
     {
       "assetId": 130160862337869,
