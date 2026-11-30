@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T05:25:27Z",
-  "generatedAt": "2026-11-29T05:25:27Z",
+  "updated": "2026-11-30T06:00:53Z",
+  "generatedAt": "2026-11-30T06:00:53Z",
   "items": [
     {
       "assetId": 117578296696133,
@@ -90,7 +90,7 @@
       "price": 140,
       "created": "2026-11-27T15:01:31.52Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-3328150848c9b8629d6784847c035e76/420/420/BackAccessory/Png/noFilter",
-      "favorites": null
+      "favorites": 0
     },
     {
       "assetId": 88255039615330,
@@ -117,7 +117,7 @@
       "price": 140,
       "created": "2026-11-27T14:57:02.732Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-7ef58d3302807df63412c6a401e2bbda/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 123835937734012,
@@ -522,7 +522,7 @@
       "price": 95,
       "created": "2026-10-18T13:51:07.011Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-f37e02c71886eb737bf6f5a9380dbf24/420/420/Hat/Png/noFilter",
-      "favorites": 156
+      "favorites": 157
     },
     {
       "assetId": 111341378132134,
@@ -1134,7 +1134,7 @@
       "price": 95,
       "created": "2026-07-12T00:13:59.688Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-bb367d4331e1a2758e253e39e6213bd0/420/420/Hat/Png/noFilter",
-      "favorites": 22
+      "favorites": 24
     },
     {
       "assetId": 82376371661109,
@@ -1223,7 +1223,7 @@
       "type": "Hat",
       "price": 105,
       "created": "2026-06-03T19:59:21.141Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-318af1eb20e3e804ccc7da334fea3233/420/420/Hat/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-b7e0880c9ca010d5ad6432c325d65afa/420/420/Hat/Png/noFilter",
       "favorites": 0
     },
     {
@@ -1701,7 +1701,7 @@
       "price": 150,
       "created": "2026-01-31T15:46:07.224Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-89ad65f8c859186a765731eea4c6417c/420/420/BackAccessory/Png/noFilter",
-      "favorites": 982
+      "favorites": 983
     },
     {
       "assetId": 139065374588767,
@@ -1773,7 +1773,7 @@
       "price": 95,
       "created": "2026-01-19T20:55:59.983Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-509f068e74b35b64c4641715c9b0e125/420/420/Hat/Png/noFilter",
-      "favorites": null
+      "favorites": 339
     },
     {
       "assetId": 130160862337869,
