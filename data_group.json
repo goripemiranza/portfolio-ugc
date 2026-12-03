@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T19:59:09Z",
-  "generatedAt": "2026-12-02T19:59:09Z",
+  "updated": "2026-12-03T23:34:27Z",
+  "generatedAt": "2026-12-03T23:34:27Z",
   "items": [
     {
       "assetId": 117578296696133,
@@ -171,7 +171,7 @@
       "price": 140,
       "created": "2026-11-27T14:45:27.581Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-cc036b908a16383beab8d09f0c297eb5/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 3
     },
     {
       "assetId": 117871375720212,
@@ -468,7 +468,7 @@
       "price": 95,
       "created": "2026-11-09T23:40:38.133Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-570db7d04862cbaf384af754d87d363e/420/420/Hat/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 121580999904060,
@@ -522,7 +522,7 @@
       "price": 95,
       "created": "2026-10-18T13:51:07.011Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-f37e02c71886eb737bf6f5a9380dbf24/420/420/Hat/Png/noFilter",
-      "favorites": 158
+      "favorites": 164
     },
     {
       "assetId": 111341378132134,
@@ -531,7 +531,7 @@
       "price": 95,
       "created": "2026-10-16T12:00:17.815Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-ed6825e528ee24fc8af5cad76bbe16c7/420/420/Hat/Png/noFilter",
-      "favorites": 787
+      "favorites": 789
     },
     {
       "assetId": 127506043559903,
@@ -540,7 +540,7 @@
       "price": 95,
       "created": "2026-10-15T17:53:38.977Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-042e862f2fbf39fde2135e8cbeda1f57/420/420/Hat/Png/noFilter",
-      "favorites": 26
+      "favorites": 27
     },
     {
       "assetId": 107836134451613,
@@ -685,15 +685,6 @@
       "created": "2026-10-09T12:27:57.284Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-fabc9be650b01d0305ea10493f9d5cf5/420/420/Hat/Png/noFilter",
       "favorites": 4
-    },
-    {
-      "assetId": 77875906258816,
-      "name": "Sparkling Robux Shades Green Add on",
-      "type": "Hat",
-      "price": 95,
-      "created": "2026-10-01T18:05:37.704Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-5dbdd38b4b731b9ae9b81a0c761a96c6/420/420/Hat/Png/noFilter",
-      "favorites": 1
     },
     {
       "assetId": 96055677428592,
@@ -1214,7 +1205,7 @@
       "type": "FaceAccessory",
       "price": 95,
       "created": "2026-06-06T21:54:16.218Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-0cdbe66d61f1d5d90cf45dfd97114a2f/420/420/FaceAccessory/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-96d9c3e73471b52dd99f03b0f41253e6/420/420/FaceAccessory/Png/noFilter",
       "favorites": 372
     },
     {
@@ -1719,7 +1710,7 @@
       "price": 105,
       "created": "2026-01-23T23:20:16.44Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-bfb54f292f5f694bfd165160d42bc47a/420/420/FaceAccessory/Png/noFilter",
-      "favorites": 57
+      "favorites": 58
     },
     {
       "assetId": 124492190423394,
@@ -1854,7 +1845,7 @@
       "price": 105,
       "created": "2025-12-15T19:01:37.367Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-c5c22a9b224b53cfb4f167c7333dffab/420/420/Hat/Png/noFilter",
-      "favorites": 216
+      "favorites": 215
     },
     {
       "assetId": 76093476566308,
