@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05T05:52:34Z",
-  "generatedAt": "2026-12-05T05:52:34Z",
+  "updated": "2026-12-06T05:38:55Z",
+  "generatedAt": "2026-12-06T05:38:55Z",
   "items": [
+    {
+      "assetId": 98044432928880,
+      "name": "Cartoony Christmas Scythe",
+      "type": "BackAccessory",
+      "price": 140,
+      "created": "2026-12-05T17:57:56.445Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-fc5f30a91e65cf24200977439fc9ebcd/420/420/BackAccessory/Png/noFilter",
+      "favorites": 1
+    },
     {
       "assetId": 117578296696133,
       "name": "Cute Cat Addon Key Of Infinite Wonders",
@@ -9,7 +18,7 @@
       "price": 140,
       "created": "2026-11-28T16:41:39.972Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-2d2e11c539de10156e163ab72f40f17c/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 109464026368546,
@@ -594,7 +603,7 @@
       "price": 95,
       "created": "2026-10-15T14:19:02.072Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0125080600bcee6518d6e11c75fd8302/420/420/Hat/Png/noFilter",
-      "favorites": 72
+      "favorites": 73
     },
     {
       "assetId": 123262857669616,
@@ -685,15 +694,6 @@
       "created": "2026-10-09T12:27:57.284Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-fabc9be650b01d0305ea10493f9d5cf5/420/420/Hat/Png/noFilter",
       "favorites": 4
-    },
-    {
-      "assetId": 96055677428592,
-      "name": "Sparkling Robux Shades White Add on",
-      "type": "Hat",
-      "price": 95,
-      "created": "2026-10-01T16:29:46.868Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-69d1c2716c0cbe1e48433421fb1cc141/420/420/Hat/Png/noFilter",
-      "favorites": 1
     },
     {
       "assetId": 100316341807358,
@@ -1908,7 +1908,7 @@
       "price": 105,
       "created": "2025-09-25T20:38:02.477Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-008eed8a8278f7714ecae349c4ee333f/420/420/Hat/Png/noFilter",
-      "favorites": 3510
+      "favorites": 3509
     },
     {
       "assetId": 131531497269464,
@@ -1917,7 +1917,7 @@
       "price": 65,
       "created": "2025-09-18T19:57:55.397Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-88ce61542082727e9684857e60108519/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 22
+      "favorites": 23
     },
     {
       "assetId": 92867934281767,
@@ -2241,7 +2241,7 @@
       "price": 150,
       "created": "2025-02-13T21:50:21.283Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-594cf1b4ebf68bb1e808d93ff6c3c6b7/420/420/BackAccessory/Png/noFilter",
-      "favorites": 315
+      "favorites": 316
     },
     {
       "assetId": 115245506922433,
