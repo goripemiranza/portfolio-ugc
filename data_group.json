@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T06:01:07Z",
-  "generatedAt": "2026-12-07T06:01:07Z",
+  "updated": "2026-12-08T09:44:01Z",
+  "generatedAt": "2026-12-08T09:44:01Z",
   "items": [
     {
       "assetId": 98044432928880,
@@ -81,7 +81,7 @@
       "price": 140,
       "created": "2026-11-27T15:03:37.722Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-abe94275b688a75ef3bb133102f105ab/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 91722345938179,
@@ -450,13 +450,13 @@
       "price": 140,
       "created": "2026-11-09T23:53:25.829Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-6b9da248d11bc84d21d4a32a76c285a0/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 130092849124186,
       "name": "Cute Christmas Skirt",
       "type": "WaistAccessory",
-      "price": 65,
+      "price": 60,
       "created": "2026-11-09T23:51:44.728Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-50eab2e9ce3641ab17cddd838470e1da/420/420/WaistAccessory/Png/noFilter",
       "favorites": 0
@@ -747,7 +747,7 @@
       "price": 95,
       "created": "2026-09-17T18:35:20.761Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-4646da3e692c83a7619b0759637f8982/420/420/Hat/Png/noFilter",
-      "favorites": 114
+      "favorites": 115
     },
     {
       "assetId": 112945433462745,
@@ -801,7 +801,7 @@
       "price": 95,
       "created": "2026-08-29T12:05:38.513Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0c93b62f8c03dc01ae01f875a096133f/420/420/Hat/Png/noFilter",
-      "favorites": 890
+      "favorites": 891
     },
     {
       "assetId": 131808482667255,
@@ -1162,15 +1162,6 @@
       "created": "2026-06-29T20:54:09.788Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-9e728fa59043f11209af014f4e504ed1/420/420/Hat/Png/noFilter",
       "favorites": 730
-    },
-    {
-      "assetId": 74864073279132,
-      "name": "Purple arcane fedora",
-      "type": "Hat",
-      "price": 95,
-      "created": "2026-06-27T18:05:46.259Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-0deba4b5a5390359725ef8dc5380d289/420/420/Hat/Png/noFilter",
-      "favorites": 496
     },
     {
       "assetId": 125177197277197,
@@ -1914,7 +1905,7 @@
       "assetId": 131531497269464,
       "name": "White and black dragon tail",
       "type": "WaistAccessory",
-      "price": 65,
+      "price": 140,
       "created": "2025-09-18T19:57:55.397Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-88ce61542082727e9684857e60108519/420/420/WaistAccessory/Png/noFilter",
       "favorites": 23
