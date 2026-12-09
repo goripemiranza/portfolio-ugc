@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T09:44:01Z",
-  "generatedAt": "2026-12-08T09:44:01Z",
+  "updated": "2026-12-09T09:23:27Z",
+  "generatedAt": "2026-12-09T09:23:27Z",
   "items": [
     {
       "assetId": 98044432928880,
@@ -18,7 +18,7 @@
       "price": 140,
       "created": "2026-11-28T16:41:39.972Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-2d2e11c539de10156e163ab72f40f17c/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 4
     },
     {
       "assetId": 109464026368546,
@@ -117,7 +117,7 @@
       "price": 140,
       "created": "2026-11-27T14:58:57.736Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-c95fc9e3d8d10994899e52573a7185b2/420/420/BackAccessory/Png/noFilter",
-      "favorites": 4
+      "favorites": 7
     },
     {
       "assetId": 72123857250901,
@@ -288,7 +288,7 @@
       "price": 140,
       "created": "2026-11-15T20:01:43.819Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-a9cec27e74855a56bdc8f23a5e2197c3/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 99321379452051,
@@ -465,7 +465,7 @@
       "assetId": 96613639844601,
       "name": "Cute Christmas Cloak",
       "type": "ShoulderAccessory",
-      "price": 55,
+      "price": 140,
       "created": "2026-11-09T23:50:50.009Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-817a72754f33d38d53b05e2d433addb2/420/420/ShoulderAccessory/Png/noFilter",
       "favorites": 1
@@ -531,7 +531,7 @@
       "price": 95,
       "created": "2026-10-18T13:51:07.011Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-f37e02c71886eb737bf6f5a9380dbf24/420/420/Hat/Png/noFilter",
-      "favorites": 168
+      "favorites": 169
     },
     {
       "assetId": 111341378132134,
@@ -774,7 +774,7 @@
       "price": 500,
       "created": "2026-09-05T15:23:27.312Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-6eac38a968866a81565b2612ee1bf115/420/420/Hat/Png/noFilter",
-      "favorites": 524
+      "favorites": 525
     },
     {
       "assetId": 114353511232461,
