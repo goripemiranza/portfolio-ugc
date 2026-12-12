@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-11T13:32:37Z",
-  "generatedAt": "2026-12-11T13:32:37Z",
+  "updated": "2026-12-12T13:36:53Z",
+  "generatedAt": "2026-12-12T13:36:53Z",
   "items": [
+    {
+      "assetId": 71313633422447,
+      "name": "Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-11T22:14:12.807Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-2e87877aa6498b4e426e24902d100d6a/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
     {
       "assetId": 116094414514612,
       "name": "Black Elegant Lily Umbrella",
@@ -252,7 +261,7 @@
       "price": 140,
       "created": "2026-11-27T15:01:31.52Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-3328150848c9b8629d6784847c035e76/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 88255039615330,
@@ -279,7 +288,7 @@
       "price": 140,
       "created": "2026-11-27T14:57:02.732Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-7ef58d3302807df63412c6a401e2bbda/420/420/BackAccessory/Png/noFilter",
-      "favorites": 2
+      "favorites": 3
     },
     {
       "assetId": 123835937734012,
@@ -288,7 +297,7 @@
       "price": 140,
       "created": "2026-11-27T14:55:37.601Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-ba7c69532afbed25292555ce230270d8/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 100718346646566,
@@ -333,7 +342,7 @@
       "price": 140,
       "created": "2026-11-27T14:45:27.581Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-cc036b908a16383beab8d09f0c297eb5/420/420/BackAccessory/Png/noFilter",
-      "favorites": 4
+      "favorites": 6
     },
     {
       "assetId": 117871375720212,
@@ -1251,7 +1260,7 @@
       "price": 95,
       "created": "2026-07-13T10:39:30.702Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-be1e8e2042a94aacf792ae461ec02aba/420/420/Hat/Png/noFilter",
-      "favorites": 137
+      "favorites": 138
     },
     {
       "assetId": 119636429786394,
@@ -1341,7 +1350,7 @@
       "price": 140,
       "created": "2026-06-21T16:57:51.925Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-868d4dab042974c4ecd29db0f01e3faa/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1827
+      "favorites": 1828
     },
     {
       "assetId": 100644221517745,
@@ -1935,7 +1944,7 @@
       "price": 105,
       "created": "2025-12-27T23:11:28.73Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-2d1b3716101f5c717b02ddaa10c615a2/420/420/FaceAccessory/Png/noFilter",
-      "favorites": 33
+      "favorites": 34
     },
     {
       "assetId": 112163449988496,
@@ -2367,7 +2376,7 @@
       "price": 110,
       "created": "2025-02-21T10:51:45.76Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-5327c8dd3cbbe27d1d80a61c69be0707/420/420/Hat/Png/noFilter",
-      "favorites": 27062
+      "favorites": 27087
     },
     {
       "assetId": 84062622353279,
