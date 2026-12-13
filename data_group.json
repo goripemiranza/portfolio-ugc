@@ -1,7 +1,205 @@
 {
-  "updated": "2026-12-12T13:36:53Z",
-  "generatedAt": "2026-12-12T13:36:53Z",
+  "updated": "2026-12-13T11:33:54Z",
+  "generatedAt": "2026-12-13T11:33:54Z",
   "items": [
+    {
+      "assetId": 122246823034955,
+      "name": "Pastel Yellow Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:41:07.559Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-66117d67e28758f28b7959f95ce5f26c/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 125933300031010,
+      "name": "Pastel Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:40:01.809Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-cf01103852a20602db34680abe84bb5c/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 91209263141256,
+      "name": "Pastel Pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:38:59.596Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-578d7dcbc16e38c777acf2de22a1e20b/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 107631125082399,
+      "name": "Pastel Green Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:37:52.584Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-34799c72b32451b72b9b2776efd3fbdd/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 79343229999974,
+      "name": "Pastel Blue Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:36:42.543Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-bf42720a43d7a1b4f6a777a96984674e/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 111345415440068,
+      "name": "Dark Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:35:30.85Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-07583b10e482c24b9c5fa94916b65ecd/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 106102030101603,
+      "name": "Dark Purple Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:33:57.722Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-1168d7675934ea976e84483dae1f022f/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 80868663228148,
+      "name": "Dark Pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:33:00.422Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-46d1363db3f53cb623fb5bad027d3e11/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 130451577417142,
+      "name": "Dark Green Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:31:53.994Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-46a6221746a3b16b3c7f1e5ea8523641/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 121776657057617,
+      "name": "Brown Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:30:18.526Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-0a060a7b254602242c2b0a1b31f59c22/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 83664774486577,
+      "name": "Dark Blue Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:27:43.572Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-90293b50877394cae478fd96f35d20a9/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 126092020123583,
+      "name": "Black Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:23:04.775Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-a8d1ddbff3e6e6d35962dbe63a5fcd2e/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 71214860374132,
+      "name": "Yellow Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:21:58.554Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-9eb79b88fa7939918db8686afb4afa65/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 85062023186463,
+      "name": "White Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:20:52.577Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-6bb8d45ace983fde12ff5837e2156ff4/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 114644078426789,
+      "name": "Light Purple Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:19:30.43Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-f08c4491c4aab3b408acfe06f2049fde/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 87316437492492,
+      "name": "Light pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:18:15.524Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-f49e5e75a169b189d7bed4da3a87c2ec/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 137599040023372,
+      "name": "Orange Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:16:52.717Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-6362972e8ad0c884a3ed25eb54cfcf93/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 75028369914668,
+      "name": "Light Green Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:15:34.859Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-d7aeaa66cb411812d610bb2db55f876b/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 79819266806964,
+      "name": "Golden Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:14:18.747Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-9cfd00c641188998a614e173f43f1e4a/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 74106271444601,
+      "name": "Cyan Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:12:03.314Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-3412c5a4adde1bdf5ce6e42fc5d1bbe3/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 106472595685276,
+      "name": "Light blue Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:09:48.269Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-19f20d5fd3f3ae72e217df4d57db5676/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 112730320929998,
+      "name": "Beige Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-12T14:05:35.346Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-81fc1c1b417a4e2191c2a0c876ae39ed/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
     {
       "assetId": 71313633422447,
       "name": "Red Christmas Tinsel Garland Boa",
@@ -13,7 +211,7 @@
     },
     {
       "assetId": 116094414514612,
-      "name": "Black Elegant Lily Umbrella",
+      "name": "Black Elegant Lily Flower Umbrella",
       "type": "BackAccessory",
       "price": 140,
       "created": "2026-12-10T15:05:23.274Z",
@@ -22,7 +220,7 @@
     },
     {
       "assetId": 85449627881762,
-      "name": "Pink Elegant Lily Umbrella",
+      "name": "Pink Elegant Lily Flower Umbrella",
       "type": "BackAccessory",
       "price": 140,
       "created": "2026-12-10T14:07:55.642Z",
@@ -612,7 +810,7 @@
       "price": 140,
       "created": "2026-11-09T23:53:25.829Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-6b9da248d11bc84d21d4a32a76c285a0/420/420/BackAccessory/Png/noFilter",
-      "favorites": 2
+      "favorites": 3
     },
     {
       "assetId": 130092849124186,
@@ -756,7 +954,7 @@
       "price": 95,
       "created": "2026-10-15T14:20:17.87Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0e8cd6d5091a46a8633937df359be791/420/420/Hat/Png/noFilter",
-      "favorites": 402
+      "favorites": 408
     },
     {
       "assetId": 139838381794802,
@@ -792,7 +990,7 @@
       "price": 140,
       "created": "2026-10-14T21:46:58.752Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-9d088a24c7587ed17a6cb47e4b36955b/420/420/BackAccessory/Png/noFilter",
-      "favorites": 3
+      "favorites": 4
     },
     {
       "assetId": 107002859031662,
@@ -954,7 +1152,7 @@
       "price": 350,
       "created": "2026-09-03T17:30:11.283Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-3f748b52a3ede998f917ffa46f3f379e/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 1899
+      "favorites": 1901
     },
     {
       "assetId": 131458359285249,
@@ -1125,7 +1323,7 @@
       "price": 95,
       "created": "2026-08-12T11:27:40.719Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-25909e06a590ac847a1a1cc06c50881d/420/420/Hat/Png/noFilter",
-      "favorites": 23
+      "favorites": 22
     },
     {
       "assetId": 86833032942528,
@@ -2232,7 +2430,7 @@
       "price": 150,
       "created": "2025-07-25T19:47:38.777Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-c072cb2e5684489592ba8afbf33de105/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1585
+      "favorites": 1586
     },
     {
       "assetId": 90634979410540,
