@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T11:33:54Z",
-  "generatedAt": "2026-12-13T11:33:54Z",
+  "updated": "2026-12-14T12:17:33Z",
+  "generatedAt": "2026-12-14T12:17:33Z",
   "items": [
     {
       "assetId": 122246823034955,
@@ -54,7 +54,7 @@
       "price": 65,
       "created": "2026-12-12T14:35:30.85Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-07583b10e482c24b9c5fa94916b65ecd/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 106102030101603,
@@ -225,7 +225,7 @@
       "price": 140,
       "created": "2026-12-10T14:07:55.642Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-d4e34185fbf000568db4bc15f01907be/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 102431868421893,
@@ -909,7 +909,7 @@
       "price": 95,
       "created": "2026-10-15T17:53:38.977Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-042e862f2fbf39fde2135e8cbeda1f57/420/420/Hat/Png/noFilter",
-      "favorites": 27
+      "favorites": 28
     },
     {
       "assetId": 107836134451613,
@@ -954,7 +954,7 @@
       "price": 95,
       "created": "2026-10-15T14:20:17.87Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0e8cd6d5091a46a8633937df359be791/420/420/Hat/Png/noFilter",
-      "favorites": 408
+      "favorites": 407
     },
     {
       "assetId": 139838381794802,
@@ -963,7 +963,7 @@
       "price": 95,
       "created": "2026-10-15T14:19:02.072Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0125080600bcee6518d6e11c75fd8302/420/420/Hat/Png/noFilter",
-      "favorites": 73
+      "favorites": 74
     },
     {
       "assetId": 123262857669616,
@@ -1161,7 +1161,7 @@
       "price": 95,
       "created": "2026-08-29T12:05:38.513Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0c93b62f8c03dc01ae01f875a096133f/420/420/Hat/Png/noFilter",
-      "favorites": 891
+      "favorites": 890
     },
     {
       "assetId": 131808482667255,
@@ -1701,7 +1701,7 @@
       "price": 150,
       "created": "2026-04-14T15:56:36.902Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-706ee630cee3161eb5b3e0d30cbc8c54/420/420/BackAccessory/Png/noFilter",
-      "favorites": 561
+      "favorites": 562
     },
     {
       "assetId": 119531051437305,
@@ -1743,7 +1743,7 @@
       "assetId": 116479189273231,
       "name": "Green and black dragon tail",
       "type": "WaistAccessory",
-      "price": 65,
+      "price": 140,
       "created": "2026-03-30T19:13:19.013Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-016cdc7cd54ad117d676e3cb08605f19/420/420/WaistAccessory/Png/noFilter",
       "favorites": 9
@@ -2061,7 +2061,7 @@
       "price": 105,
       "created": "2026-01-23T23:20:16.44Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-bfb54f292f5f694bfd165160d42bc47a/420/420/FaceAccessory/Png/noFilter",
-      "favorites": 58
+      "favorites": 60
     },
     {
       "assetId": 124492190423394,
