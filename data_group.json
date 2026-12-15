@@ -1,7 +1,169 @@
 {
-  "updated": "2026-12-14T12:17:33Z",
-  "generatedAt": "2026-12-14T12:17:33Z",
+  "updated": "2026-12-15T18:13:51Z",
+  "generatedAt": "2026-12-15T18:13:51Z",
   "items": [
+    {
+      "assetId": 95902692902831,
+      "name": "Long Pink Gradient Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:53:20.176Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-5f43263c09feda943940584f30445067/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 111833704284780,
+      "name": "Long Ice Blue Gradient Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:52:17.063Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-a1e2dfd7ca16578321a988117887abe3/420/420/Hat/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 72010103134019,
+      "name": "Long Dark Green Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:51:18.544Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-61c4da3d6471dbfdaac1f1c168c272c8/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 139371746587335,
+      "name": "Long Christmas Candy Cane Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:50:04.732Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-fc9840ef2fedbb748a6c1075a1454676/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 112045481109712,
+      "name": "Long Dark Purple Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:49:00.35Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-c4cc0272ae5e011558a4959777d417b9/420/420/Hat/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 125527450621177,
+      "name": "Long Golden Yellow Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:47:39.146Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-86892d8aad74a46453071d56b51706c2/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 140338897644517,
+      "name": "Long Red Dragon Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:46:40.177Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-28a1f18690fbdb91513f5c6bc3e748de/420/420/Hat/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 93338552938090,
+      "name": "Long Green and Gold Marble Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:45:26.875Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-c8fa21ad2e1ef3718ab85f6dd6db1d34/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 81630817770850,
+      "name": "Long Black and White Horns with Gold Trim",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:43:39.149Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-d6b6fe2c3cdafd0c0eda51e529cec73f/420/420/Hat/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 93581181162392,
+      "name": "Long Pink and Blue Cotton Candy Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:42:15.55Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-b0962ec39484571ff01817d8fa08c58d/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 128085316656647,
+      "name": "Long Pink and White Checkered Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:40:51.455Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-677dfc21aeea86b81371d4cc5d82a9d4/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 134373763069068,
+      "name": "Long Pastel Rainbow Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:39:10.692Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-228208671bf9b19d3fa3541d40b0597d/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 99601784145631,
+      "name": "Long White to Baby Blue Gradient Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:38:07.499Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-c8572b3c54ac73f613082b982840449f/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 135502180519083,
+      "name": "Long White to Pink Gradient Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:36:58.842Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-3a8f80dcbb089af17292c35ef6866143/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 90083338528571,
+      "name": "Long Blue and Purple Galaxy Horns",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:32:08.117Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-9ad9a3847818dc92150dc566d1aaffe6/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 113282965282976,
+      "name": "Long White Horns with Black Tips",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:29:02.654Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-eb5fc89500f575308445e86ca20d2ff4/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 137361967295428,
+      "name": "Long Black Horns with White Tips",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:27:14.765Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-5716718a790bb725db842101c385a480/420/420/Hat/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 103902067859437,
+      "name": "Long Brown Horns with Ivory Tips",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-15T00:25:56.906Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-a8c5792602bff4e7a043181478183422/420/420/Hat/Png/noFilter",
+      "favorites": 1
+    },
     {
       "assetId": 122246823034955,
       "name": "Pastel Yellow Christmas Tinsel Garland Boa",
@@ -81,7 +243,7 @@
       "price": 65,
       "created": "2026-12-12T14:31:53.994Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-46a6221746a3b16b3c7f1e5ea8523641/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 121776657057617,
@@ -108,7 +270,7 @@
       "price": 65,
       "created": "2026-12-12T14:23:04.775Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-a8d1ddbff3e6e6d35962dbe63a5fcd2e/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 71214860374132,
@@ -162,7 +324,7 @@
       "price": 65,
       "created": "2026-12-12T14:15:34.859Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-d7aeaa66cb411812d610bb2db55f876b/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 79819266806964,
@@ -198,7 +360,7 @@
       "price": 65,
       "created": "2026-12-12T14:05:35.346Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-81fc1c1b417a4e2191c2a0c876ae39ed/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 71313633422447,
@@ -306,7 +468,7 @@
       "price": 140,
       "created": "2026-12-09T22:15:51.457Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-acd157e475dda96d0d9e2a2f85990de6/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 89060547429797,
@@ -333,7 +495,7 @@
       "price": 140,
       "created": "2026-12-09T22:12:00.619Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-694b1c194119dee54c658eefcc103125/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 118883092924403,
@@ -369,7 +531,7 @@
       "price": 140,
       "created": "2026-12-05T17:57:56.445Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-fc5f30a91e65cf24200977439fc9ebcd/420/420/BackAccessory/Png/noFilter",
-      "favorites": 136
+      "favorites": 137
     },
     {
       "assetId": 117578296696133,
@@ -639,7 +801,7 @@
       "price": 140,
       "created": "2026-11-15T20:11:04.227Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-4ccc400516a2ee1945d99c2cd1eecbcf/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 3
     },
     {
       "assetId": 96400876655337,
@@ -774,7 +936,7 @@
       "price": 95,
       "created": "2026-11-13T14:37:07.451Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-c06a211d9dc0921f4a79a8ceeae1307b/420/420/Hat/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 131263529388863,
@@ -882,7 +1044,7 @@
       "price": 95,
       "created": "2026-10-18T13:55:07.941Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-6799b2a3ab47930fb25d71614de4aead/420/420/Hat/Png/noFilter",
-      "favorites": 7
+      "favorites": 9
     },
     {
       "assetId": 74694838044750,
@@ -1026,7 +1188,7 @@
       "price": 140,
       "created": "2026-10-12T18:40:16.881Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-b54bfbffb9a603315c434e4218d61c42/420/420/BackAccessory/Png/noFilter",
-      "favorites": 17
+      "favorites": 19
     },
     {
       "assetId": 73673382076237,
@@ -1995,7 +2157,7 @@
       "assetId": 73626305203111,
       "name": "Pink and black dragon tail",
       "type": "WaistAccessory",
-      "price": 65,
+      "price": 140,
       "created": "2026-02-07T18:04:30.526Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0270b5cbbf1b56674f0b62b13fd78f93/420/420/WaistAccessory/Png/noFilter",
       "favorites": 7
@@ -2367,7 +2529,7 @@
       "price": 105,
       "created": "2025-08-05T20:41:58.18Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-74684510f7b34a7559d0437f7421f563/420/420/Hat/Png/noFilter",
-      "favorites": 399
+      "favorites": 401
     },
     {
       "assetId": 76680987618680,
@@ -2520,7 +2682,7 @@
       "price": 150,
       "created": "2025-03-21T21:02:45.043Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-4e84f320e1ff2abd8edc5bb01b5b5d94/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1051
+      "favorites": 1052
     },
     {
       "assetId": 84767700611805,
@@ -2574,7 +2736,7 @@
       "price": 110,
       "created": "2025-02-21T10:51:45.76Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-5327c8dd3cbbe27d1d80a61c69be0707/420/420/Hat/Png/noFilter",
-      "favorites": 27087
+      "favorites": 27091
     },
     {
       "assetId": 84062622353279,
