@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-16T11:00:32Z",
-  "generatedAt": "2026-12-16T11:00:32Z",
+  "updated": "2026-12-17T04:36:42Z",
+  "generatedAt": "2026-12-17T04:36:42Z",
   "items": [
+    {
+      "assetId": 90501245704618,
+      "name": "White Emissive Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 300,
+      "created": "2026-12-16T16:23:53.743Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-9e5a2a8f69b85c18bd07119648d96c16/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 1
+    },
     {
       "assetId": 95902692902831,
       "name": "Long Pink Gradient Horns",
@@ -549,7 +558,7 @@
       "price": 140,
       "created": "2026-11-28T13:18:47.561Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0fc3a39b00a13e2e706857623273a1fc/420/420/BackAccessory/Png/noFilter",
-      "favorites": 2
+      "favorites": 6
     },
     {
       "assetId": 94807180170665,
@@ -1116,7 +1125,7 @@
       "price": 95,
       "created": "2026-10-15T14:20:17.87Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0e8cd6d5091a46a8633937df359be791/420/420/Hat/Png/noFilter",
-      "favorites": 408
+      "favorites": 409
     },
     {
       "assetId": 139838381794802,
@@ -2304,7 +2313,7 @@
       "price": 105,
       "created": "2025-12-27T23:11:28.73Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-2d1b3716101f5c717b02ddaa10c615a2/420/420/FaceAccessory/Png/noFilter",
-      "favorites": 34
+      "favorites": 33
     },
     {
       "assetId": 112163449988496,
@@ -2321,7 +2330,7 @@
       "type": "FaceAccessory",
       "price": 105,
       "created": "2025-12-22T21:20:26.37Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-b7525cf306124ff16ba54687788fb3cc/420/420/FaceAccessory/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-be86c022f040e195a3dabe504228383d/420/420/FaceAccessory/Png/noFilter",
       "favorites": 262
     },
     {
@@ -2348,7 +2357,7 @@
       "type": "BackAccessory",
       "price": 150,
       "created": "2025-12-21T16:10:51.533Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-b5bc635e99a7aa5839b8b6036d085735/420/420/BackAccessory/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-db16fa45a8c7a82341d6efb389ef14c9/420/420/BackAccessory/Png/noFilter",
       "favorites": 641
     },
     {
