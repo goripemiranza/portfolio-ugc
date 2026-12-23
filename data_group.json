@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T05:28:11Z",
-  "generatedAt": "2026-12-22T05:28:11Z",
+  "updated": "2026-12-23T04:44:10Z",
+  "generatedAt": "2026-12-23T04:44:10Z",
   "items": [
     {
       "assetId": 133361377311116,
@@ -1215,7 +1215,7 @@
       "price": 95,
       "created": "2026-10-15T15:07:24.077Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-366df17974af6e2b7f9e6d93dea86c72/420/420/Hat/Png/noFilter",
-      "favorites": 103
+      "favorites": 102
     },
     {
       "assetId": 97018449375542,
@@ -1296,7 +1296,7 @@
       "price": 65,
       "created": "2026-10-13T23:59:56.003Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0b87dde917b3e3b5c735d3a2f804d916/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 5
+      "favorites": 6
     },
     {
       "assetId": 113433654073129,
@@ -1599,7 +1599,7 @@
       "assetId": 103580402023205,
       "name": "Goth dark elegant lily umbrella",
       "type": "BackAccessory",
-      "price": 95,
+      "price": 140,
       "created": "2026-08-12T22:27:18.407Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-b5c3d35c565149cd08caaa38f7cd7592/420/420/BackAccessory/Png/noFilter",
       "favorites": 35
@@ -1611,7 +1611,7 @@
       "price": 95,
       "created": "2026-08-12T11:27:40.719Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-25909e06a590ac847a1a1cc06c50881d/420/420/Hat/Png/noFilter",
-      "favorites": 22
+      "favorites": 23
     },
     {
       "assetId": 86833032942528,
@@ -2421,7 +2421,7 @@
       "price": 95,
       "created": "2025-12-30T03:42:09.013Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-a30f07c1eeb0cd22603d85432560075a/420/420/FaceAccessory/Png/noFilter",
-      "favorites": 189
+      "favorites": 190
     },
     {
       "assetId": 93774719738585,
@@ -2429,7 +2429,7 @@
       "type": "FaceAccessory",
       "price": 105,
       "created": "2025-12-27T23:11:28.73Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-2d1b3716101f5c717b02ddaa10c615a2/420/420/FaceAccessory/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-289723da26e5c44d552cb5433c41647b/420/420/FaceAccessory/Png/noFilter",
       "favorites": 33
     },
     {
