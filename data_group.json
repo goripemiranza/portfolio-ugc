@@ -1,7 +1,268 @@
 {
-  "updated": "2026-12-24T04:49:57Z",
-  "generatedAt": "2026-12-24T04:49:57Z",
+  "updated": "2026-12-25T04:35:43Z",
+  "generatedAt": "2026-12-25T04:35:43Z",
   "items": [
+    {
+      "assetId": 133687746426437,
+      "name": "Black Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T18:13:14.44Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-9e17a427c9be332c276fa57794ad9f8c/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 94401700436926,
+      "name": "Pastel Pink Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T18:05:07.426Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-e35d9041c918e52272211f0f4ff5a0f5/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 108564293627732,
+      "name": "Rainbow Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T18:00:45.041Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-4710a8e663aa0bc38ccc82bf7b66712a/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 79299241198890,
+      "name": "White Pink Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T17:30:57.131Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-f0018c8b30ddc02b8e627465694867ae/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 117937675848927,
+      "name": "Black White Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T16:43:44.694Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-b9f3e32ba29f3784894dc7811bce5130/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 77290485532345,
+      "name": "Black Gold Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T16:41:39.591Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-8b38ad08db57771836883a3529d89e32/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 91160232478222,
+      "name": "Silver Gold Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T16:40:29.191Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-2a58365a07cf772783071826e07c28d1/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 101933026131799,
+      "name": "Rainbow Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:21:29.836Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-f989c6559911ef727301b813592a2e5e/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 106517665245661,
+      "name": "Blue Pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:20:36.941Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-90723e1a48097942eba9d557b3e8cbed/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 86054639879776,
+      "name": "Green Pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:19:24.546Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-1f8b2d6c652b0c7f76463b4eee22d131/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 138112574184892,
+      "name": "Orange Cyan Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:18:27.615Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-cafb0b23f6fd5ef64e57fc4941b30a03/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 136334551040338,
+      "name": "Gold Blue Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:17:32.554Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-79dc59e0f97d5f92598e9daaaff77227/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 89084891821814,
+      "name": "Gold Green Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:16:51.562Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-c89337175b19bee4d84a706eb9b81ec3/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 95241173190381,
+      "name": "Gold Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:16:04.551Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-09d2b009d8335c4d663c75c5d51bfe92/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 71566484383413,
+      "name": "Green Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:14:25.071Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-1741725c3b4a367e616b243f9329b305/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 130152325368522,
+      "name": "Black Orange Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:13:25.359Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-2797005ac3389a17b8e59a28cd6678c7/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 140292785695928,
+      "name": "Black Purple Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:12:39.788Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-c7699682329a220a5976dbeb0df42f39/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 78502810992381,
+      "name": "Black Pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:11:56.413Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-eb9bc2981574171cabe2e00317b0e587/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 102453507257835,
+      "name": "Black Cyan Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:11:16.91Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-bf3faeb69b2bde30425ee46c9197c1ec/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 127906226346236,
+      "name": "Black Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:10:30.516Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-f8ebd11e2236e142212257b157d25961/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 88698350028223,
+      "name": "White Cyan Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:09:41.382Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-06f003d5c2ea311a2093710fad528290/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 70989926218957,
+      "name": "White Purple Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:08:57.383Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-e4f024cfc686e4cc9b2097bb1d0e452e/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 122668376884810,
+      "name": "White Pink Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:08:00.397Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-805d57fb819db3db01702c24d6d7ea34/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 1
+    },
+    {
+      "assetId": 87772076778189,
+      "name": "White Blue Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:07:05.058Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-a4214eab066df928ca6a98016cd7d1a4/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 118975232829363,
+      "name": "White Green Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:06:19.956Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-0451406fff8ab76c321b24539c66a790/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 137695855447911,
+      "name": "White Red Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:05:28.611Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-f90aa9f5861a93d290d917e41ca1617d/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 136655881093775,
+      "name": "Black White Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:04:10.25Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-a75df5f7a8b68c92c945f8a8fba59f52/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 122390594016990,
+      "name": "Gold Black Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:02:52.918Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-966657c2874e5002d11a3e1924cd4a04/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 111979661306980,
+      "name": "Gold Silver Christmas Tinsel Garland Boa",
+      "type": "JacketAccessory",
+      "price": 65,
+      "created": "2026-12-24T02:00:50.052Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-4427c6d55fdb233efff1a803965f40bd/420/420/JacketAccessory/Png/noFilter",
+      "favorites": 0
+    },
     {
       "assetId": 133361377311116,
       "name": "White Bubble Addon 2027 Sparkler",
@@ -126,7 +387,7 @@
       "price": 300,
       "created": "2026-12-16T16:23:53.743Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-9e5a2a8f69b85c18bd07119648d96c16/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 95902692902831,
@@ -1314,7 +1575,7 @@
       "price": 140,
       "created": "2026-10-12T18:40:16.881Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-b54bfbffb9a603315c434e4218d61c42/420/420/BackAccessory/Png/noFilter",
-      "favorites": 21
+      "favorites": 22
     },
     {
       "assetId": 73673382076237,
@@ -2420,7 +2681,7 @@
       "type": "FaceAccessory",
       "price": 95,
       "created": "2025-12-30T03:42:09.013Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-a30f07c1eeb0cd22603d85432560075a/420/420/FaceAccessory/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-cb8b6860753c1db8de073e9023fa20cc/420/420/FaceAccessory/Png/noFilter",
       "favorites": 190
     },
     {
@@ -2574,7 +2835,7 @@
       "price": 95,
       "created": "2025-09-15T08:41:29.76Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-74ad1aaec406080b7e287288a6fcc764/420/420/Hat/Png/noFilter",
-      "favorites": 18
+      "favorites": 19
     },
     {
       "assetId": 79738540625712,
@@ -2799,7 +3060,7 @@
       "price": 150,
       "created": "2025-03-21T21:19:04.767Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-9b8260384f03b5a23197731d10ac333e/420/420/BackAccessory/Png/noFilter",
-      "favorites": 10359
+      "favorites": 10360
     },
     {
       "assetId": 134542294659432,
