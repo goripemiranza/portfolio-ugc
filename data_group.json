@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-25T04:35:43Z",
-  "generatedAt": "2026-12-25T04:35:43Z",
+  "updated": "2026-12-26T04:32:31Z",
+  "generatedAt": "2026-12-26T04:32:31Z",
   "items": [
+    {
+      "assetId": 131934932456236,
+      "name": "White Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T22:35:02.675Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-0f7a110ba885b10512dbf3be23a53a35/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
+    {
+      "assetId": 102159184064235,
+      "name": "Gold Tinsel Addon for 2027 Sparkler",
+      "type": "Hat",
+      "price": 105,
+      "created": "2026-12-24T22:30:07.569Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-8018358dfccd07d1a4f3ac902b247331/420/420/Hat/Png/noFilter",
+      "favorites": 0
+    },
     {
       "assetId": 133687746426437,
       "name": "Black Addon for 2027 Sparkler",
@@ -207,7 +225,7 @@
       "price": 65,
       "created": "2026-12-24T02:08:00.397Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-805d57fb819db3db01702c24d6d7ea34/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 87772076778189,
@@ -387,7 +405,7 @@
       "price": 300,
       "created": "2026-12-16T16:23:53.743Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-9e5a2a8f69b85c18bd07119648d96c16/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 2
+      "favorites": 3
     },
     {
       "assetId": 95902692902831,
@@ -778,12 +796,12 @@
     },
     {
       "assetId": 102431868421893,
-      "name": "Black and Pink Elegant Lily Umbrella",
+      "name": "Black and Pink Elegant Lily Flower Umbrella",
       "type": "BackAccessory",
       "price": 140,
       "created": "2026-12-10T13:50:43.66Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-b4ca712d26dc97a20329c147bca33cc7/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 114086083462763,
@@ -981,7 +999,7 @@
       "price": 140,
       "created": "2026-11-27T15:04:32.664Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-29d5b65a768d3ae8a8053497254306ea/420/420/BackAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 100583173318120,
@@ -1422,7 +1440,7 @@
       "price": 95,
       "created": "2026-10-18T19:59:15.629Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-7d01e6195312a4c09970c4554e904cba/420/420/Hat/Png/noFilter",
-      "favorites": 18
+      "favorites": 19
     },
     {
       "assetId": 82373984402445,
@@ -1566,7 +1584,7 @@
       "price": 65,
       "created": "2026-10-13T23:32:53.912Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-84cb6ecb9004687943fcbc050e307318/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 18
+      "favorites": 48
     },
     {
       "assetId": 120363885763797,
@@ -1800,7 +1818,7 @@
       "price": 95,
       "created": "2026-08-17T00:06:13.773Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-98e6e015361d3eb3b9bf6f4ea098d495/420/420/Hat/Png/noFilter",
-      "favorites": 374
+      "favorites": 375
     },
     {
       "assetId": 130638074348045,
@@ -1917,7 +1935,7 @@
       "price": 95,
       "created": "2026-08-10T19:23:54.859Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-96f47d05aa3cce7f2196db30a6ef7f3a/420/420/Hat/Png/noFilter",
-      "favorites": 83
+      "favorites": 84
     },
     {
       "assetId": 127799795094917,
@@ -1962,7 +1980,7 @@
       "price": 95,
       "created": "2026-07-26T20:04:19.365Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-9ea39bd803fb1334ae7a4a94c64aa038/420/420/Hat/Png/noFilter",
-      "favorites": 21
+      "favorites": 22
     },
     {
       "assetId": 93876979367445,
@@ -2232,7 +2250,7 @@
       "price": 95,
       "created": "2026-04-25T14:52:05.919Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-67e1ee3b40b4e380af12ca06e9f091f8/420/420/Hat/Png/noFilter",
-      "favorites": 168
+      "favorites": 169
     },
     {
       "assetId": 113706917996053,
@@ -3042,7 +3060,7 @@
       "price": 150,
       "created": "2025-04-22T12:51:25.18Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-7144e72feb22426f7aae6b1b60627b63/420/420/BackAccessory/Png/noFilter",
-      "favorites": 798
+      "favorites": 797
     },
     {
       "assetId": 86984436602601,
