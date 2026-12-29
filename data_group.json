@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T04:41:08Z",
-  "generatedAt": "2026-12-28T04:41:08Z",
+  "updated": "2026-12-29T05:54:59Z",
+  "generatedAt": "2026-12-29T05:54:59Z",
   "items": [
     {
       "assetId": 131934932456236,
@@ -765,7 +765,7 @@
       "price": 65,
       "created": "2026-12-12T14:05:35.346Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-81fc1c1b417a4e2191c2a0c876ae39ed/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 71313633422447,
@@ -891,7 +891,7 @@
       "price": 140,
       "created": "2026-12-09T22:13:25.436Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-ee3ee0fd8553a93d5fb2a9ce1d4f3291/420/420/BackAccessory/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 113953357946203,
@@ -1575,7 +1575,7 @@
       "price": 65,
       "created": "2026-10-13T23:59:56.003Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0b87dde917b3e3b5c735d3a2f804d916/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 6
+      "favorites": 7
     },
     {
       "assetId": 113433654073129,
@@ -1584,7 +1584,7 @@
       "price": 65,
       "created": "2026-10-13T23:32:53.912Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-84cb6ecb9004687943fcbc050e307318/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 57
+      "favorites": 58
     },
     {
       "assetId": 120363885763797,
@@ -1701,7 +1701,7 @@
       "price": 500,
       "created": "2026-09-05T15:23:27.312Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-6eac38a968866a81565b2612ee1bf115/420/420/Hat/Png/noFilter",
-      "favorites": 525
+      "favorites": 526
     },
     {
       "assetId": 114353511232461,
@@ -2069,7 +2069,7 @@
       "type": "BackAccessory",
       "price": 140,
       "created": "2026-07-02T10:20:38.952Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-3417fc126237b7d7e8821d9c15bf5a05/420/420/BackAccessory/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-faa1e983ac2b3171236b1bf4774bd707/420/420/BackAccessory/Png/noFilter",
       "favorites": 0
     },
     {
@@ -2078,7 +2078,7 @@
       "type": "Hat",
       "price": 95,
       "created": "2026-07-01T20:56:40.248Z",
-      "thumb": "https://tr.rbxcdn.com/180DAY-69fb50178852b0cf28fe6a7d2ffd1727/420/420/Hat/Png/noFilter",
+      "thumb": "https://tr.rbxcdn.com/180DAY-58fd280a0b7363501141cad9f738a6e3/420/420/Hat/Png/noFilter",
       "favorites": 5
     },
     {
@@ -2331,7 +2331,7 @@
       "price": 95,
       "created": "2026-03-30T19:10:51.3Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-70a6124afb3216620e106d610adb1647/420/420/Hat/Png/noFilter",
-      "favorites": 15
+      "favorites": 17
     },
     {
       "assetId": 112577329708228,
@@ -2628,7 +2628,7 @@
       "price": 105,
       "created": "2026-01-23T23:20:16.44Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-bfb54f292f5f694bfd165160d42bc47a/420/420/FaceAccessory/Png/noFilter",
-      "favorites": 60
+      "favorites": 61
     },
     {
       "assetId": 124492190423394,
