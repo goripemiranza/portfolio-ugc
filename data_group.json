@@ -1,7 +1,16 @@
 {
-  "updated": "2027-01-01T05:17:00Z",
-  "generatedAt": "2027-01-01T05:17:00Z",
+  "updated": "2027-01-02T04:49:00Z",
+  "generatedAt": "2027-01-02T04:49:00Z",
   "items": [
+    {
+      "assetId": 78997295155390,
+      "name": "Black Addon for Crafty Violet Papervalk",
+      "type": "Hat",
+      "price": 95,
+      "created": "2026-12-31T23:05:57.867Z",
+      "thumb": "https://tr.rbxcdn.com/180DAY-ded173fe9a2e5dfa7de122e819f8cd59/420/420/Hat/Png/noFilter",
+      "favorites": 52
+    },
     {
       "assetId": 131934932456236,
       "name": "White Tinsel Addon for 2027 Sparkler",
@@ -369,7 +378,7 @@
       "price": 500,
       "created": "2026-12-17T18:33:44.892Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-a4d553486804df44df4e3e7b70002220/420/420/Hat/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 137004745637478,
@@ -513,7 +522,7 @@
       "price": 95,
       "created": "2026-12-15T00:39:10.692Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-228208671bf9b19d3fa3541d40b0597d/420/420/Hat/Png/noFilter",
-      "favorites": 0
+      "favorites": 1
     },
     {
       "assetId": 99601784145631,
@@ -774,7 +783,7 @@
       "price": 65,
       "created": "2026-12-11T22:14:12.807Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-2e87877aa6498b4e426e24902d100d6a/420/420/JacketAccessory/Png/noFilter",
-      "favorites": 1
+      "favorites": 2
     },
     {
       "assetId": 116094414514612,
@@ -954,7 +963,7 @@
       "price": 140,
       "created": "2026-11-28T13:18:47.561Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-0fc3a39b00a13e2e706857623273a1fc/420/420/BackAccessory/Png/noFilter",
-      "favorites": 6
+      "favorites": 7
     },
     {
       "assetId": 94807180170665,
@@ -1458,7 +1467,7 @@
       "price": 95,
       "created": "2026-10-18T13:51:07.011Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-f37e02c71886eb737bf6f5a9380dbf24/420/420/Hat/Png/noFilter",
-      "favorites": 168
+      "favorites": 181
     },
     {
       "assetId": 111341378132134,
@@ -1584,7 +1593,7 @@
       "price": 65,
       "created": "2026-10-13T23:32:53.912Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-84cb6ecb9004687943fcbc050e307318/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 68
+      "favorites": 71
     },
     {
       "assetId": 120363885763797,
@@ -1746,7 +1755,7 @@
       "price": 95,
       "created": "2026-08-19T21:28:28.504Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-79e1a66292e0234e0062e374f016af26/420/420/Hat/Png/noFilter",
-      "favorites": 5
+      "favorites": 6
     },
     {
       "assetId": 104437432462824,
@@ -2025,7 +2034,7 @@
       "price": 95,
       "created": "2026-07-13T10:39:30.702Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-be1e8e2042a94aacf792ae461ec02aba/420/420/Hat/Png/noFilter",
-      "favorites": 137
+      "favorites": 139
     },
     {
       "assetId": 119636429786394,
@@ -2061,7 +2070,7 @@
       "price": 65,
       "created": "2026-07-10T14:44:29.373Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-ffb5c783bec931aa534a5864803ab5d6/420/420/WaistAccessory/Png/noFilter",
-      "favorites": 92
+      "favorites": 94
     },
     {
       "assetId": 84750572219288,
@@ -2142,7 +2151,7 @@
       "price": 105,
       "created": "2026-05-31T10:54:49.503Z",
       "thumb": "https://tr.rbxcdn.com/180DAY-1fdb25f793b0673ffebd642b38dffa0c/420/420/Hat/Png/noFilter",
-      "favorites": 4
+      "favorites": 5
     },
     {
       "assetId": 88485663553013,
